@@ -8,7 +8,7 @@ async function main() {
   const [firstArg, ...rest] = args;
 
   if (!firstArg) {
-    console.error('Usage: diagramify setup | diagramify "process description"');
+    console.error('Usage: gendiagram setup | gendiagram "process description"');
     process.exit(1);
   }
 
@@ -19,7 +19,7 @@ async function main() {
 
   const description = [firstArg, ...rest].join(' ').trim();
   if (!description) {
-    console.error('Please provide a process description, e.g. diagramify "User signs in then dashboard loads"');
+    console.error('Please provide a process description, e.g. gendiagram "User signs in then dashboard loads"');
     process.exit(1);
   }
 

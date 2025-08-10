@@ -1,10 +1,10 @@
 {
-  "name": "diagramify",
+  "name": "gendiagram",
   "version": "0.1.0",
   "description": "Convert plain English process descriptions into SVG diagrams using the Groq API.",
   "type": "module",
   "bin": {
-    "diagramify": "./bin/cli.js"
+    "gendiagram": "./bin/cli.js"
   },
   "scripts": {
     "start": "node ./bin/cli.js"
@@ -27,4 +27,3 @@
   "author": "",
   "license": "MIT"
 }
-
