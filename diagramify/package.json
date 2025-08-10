@@ -1,0 +1,30 @@
+{
+  "name": "diagramify",
+  "version": "0.1.0",
+  "description": "Convert plain English process descriptions into SVG diagrams using the Groq API.",
+  "type": "module",
+  "bin": {
+    "diagramify": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node ./bin/cli.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "inquirer": "^9.2.12",
+    "node-fetch": "^3.3.2",
+    "open": "^9.1.0"
+  },
+  "keywords": [
+    "diagram",
+    "svg",
+    "cli",
+    "groq",
+    "flowchart"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
