@@ -3,7 +3,6 @@ import process from 'process';
 import { setupGroqKey } from '../lib/setup.js';
 import { generateDiagram } from '../lib/generate.js';
 
-// Simple CLI router
 async function main() {
   const args = process.argv.slice(2);
   const [firstArg, ...rest] = args;
@@ -18,7 +17,6 @@ async function main() {
     return;
   }
 
-  // Treat full argv joined as description if user passed quoted text or multiple words
   const description = [firstArg, ...rest].join(' ').trim();
   if (!description) {
     console.error('Please provide a process description, e.g. diagramify "User signs in then dashboard loads"');
